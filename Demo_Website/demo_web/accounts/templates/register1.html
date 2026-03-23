@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>verify</title>
+</head>
+<body>
+
+<h2>Enter Email</h2>
+
+<form method="POST" action="">
+    {% csrf_token %}
+    
+    <input type="email" name="email" placeholder="Enter Email" required><br><br>
+    
+    <button type="submit">Send OTP</button>
+</form>
+
+</body>
+</html>
